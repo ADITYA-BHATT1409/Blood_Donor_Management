@@ -1,0 +1,18 @@
+{% extends 'layout.html' %}
+
+{% block body %}
+<div class="jumbotron" style="max-width: 500px; margin: 40px auto; padding: 2.5rem !important;">
+  <h1 style="text-align: center; margin-bottom: 2rem;">Login</h1>
+  <form action="" method="POST">
+    <div class="form-group" style="margin-bottom: 1.5rem;">
+      <label>Email Address</label>
+      <input type="email" name="email" class="form-control" placeholder="Enter registered email" value="{{request.form.email or ''}}" required>
+    </div>
+    <div class="form-group" style="margin-bottom: 2rem;">
+      <label>Password</label>
+      <input type="password" name="password" class="form-control" placeholder="Enter password" value="{{request.form.password or ''}}" required>
+    </div>
+    <button type="submit" class="btn btn-primary btn-block" style="padding: 12px; font-size: 1.05rem;">Submit</button>
+  </form>
+</div>
+{% endblock %}

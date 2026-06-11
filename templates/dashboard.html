@@ -1,0 +1,18 @@
+{% extends 'layout.html' %}
+
+{% block body %}
+<div class="jumbotron">
+  <h1>Welcome, <span style="color: var(--text-light);">{{session.e_id}}</span></h1>
+  <p style="font-size: 1.1rem; color: var(--text-light);">Current Blood Group Stock Availability:</p>
+  <hr class="my-4">
+  
+  <div class="inventory-grid">
+    {% for detail in details %}
+      <div class="inventory-card">
+        <div class="blood-type">{{detail.B_GROUP}}</div>
+        <div class="blood-volume">{{detail.TOTAL_PACKETS}} units</div>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

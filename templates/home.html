@@ -1,0 +1,40 @@
+{% extends 'layout.html' %}
+
+{% block body %}
+<div class="jumbotron">
+  <div class="hero-container">
+    <div>
+      <h1>Welcome to Blood Bank Monitoring System</h1>
+      <p style="font-size: 1.15rem; color: var(--text-light); line-height: 1.6; margin-bottom: 2rem;">
+        Most people are able to give blood, but only <strong>4%</strong> actually do. Your contribution can save lives in critical situations. 
+      </p>
+      
+      <h5 style="font-weight: 700; color: var(--primary-red); margin-bottom: 1rem;">Who can donate?</h5>
+      <ul style="list-style: none; padding-left: 0; margin-bottom: 2rem;">
+        <li style="margin-bottom: 12px; display: flex; align-items: center;">
+          <span style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background-color: var(--primary-red); margin-right: 12px;"></span>
+          Are fit and healthy
+        </li>
+        <li style="margin-bottom: 12px; display: flex; align-items: center;">
+          <span style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background-color: var(--primary-red); margin-right: 12px;"></span>
+          Weigh at least 50kg (7st 12lb)
+        </li>
+        <li style="margin-bottom: 12px; display: flex; align-items: center;">
+          <span style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background-color: var(--primary-red); margin-right: 12px;"></span>
+          Are 17–66 years old (or up to 70 if previously donated)
+        </li>
+        <li style="margin-bottom: 12px; display: flex; align-items: center;">
+          <span style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background-color: var(--primary-red); margin-right: 12px;"></span>
+          Over 70 and have donated in the last two years
+        </li>
+      </ul>
+      
+      <a href="/contact" class="btn btn-primary btn-lg">Request Blood / Contact Us</a>
+    </div>
+    
+    <div class="hero-img-container">
+      <img class="hero-img" src="{{url_for('static', filename='creation_of_adam_blood.jpg')}}" alt="Creation of Adam Blood drop aesthetic">
+    </div>
+  </div>
+</div>
+{% endblock %}

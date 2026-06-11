@@ -1,0 +1,35 @@
+{% extends 'layout.html'%}
+
+{% block body %}
+<div class="jumbotron">
+  <h1>Blood Requests</h1>
+  <hr class="my-4">
+  <div class="table-responsive">
+    <table class="table table-hover">
+      <thead>
+        <tr>
+          <th>Contact Id</th>
+          <th>Name</th>
+          <th>Blood Group</th>
+          <th>Packets Required</th>
+          <th>Address</th>
+          <th colspan="2" style="text-align: center;">Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for request in requests %}
+          <tr>
+            <td>{{request.CONTACT_ID}}</td>
+            <td style="font-weight: 600;">{{request.F_NAME}}</td>
+            <td><span class="badge badge-danger" style="background-color: var(--primary-red); font-size: 0.95rem; padding: 6px 12px;">{{request.B_GROUP}}</span></td>
+            <td style="font-weight: 600;">{{request.C_PACKETS}}</td>
+            <td>{{request.ADRESS}}</td>
+            <td style="text-align: center;"><a href="notifications/accept" class="btn btn-success" style="border-radius: var(--radius-sm); font-weight: 600; padding: 6px 16px;">Accept</a></td>
+            <td style="text-align: center;"><a href="notifications/decline" class="btn btn-danger" style="border-radius: var(--radius-sm); font-weight: 600; padding: 6px 16px;">Decline</a></td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock%}

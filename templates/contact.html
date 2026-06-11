@@ -1,0 +1,28 @@
+{% extends 'layout.html' %}
+
+{% block body %}
+<div class="jumbotron" style="max-width: 650px; margin: 40px auto; padding: 2.5rem !important;">
+  <h1 style="text-align: center; margin-bottom: 0.5rem;">Request Blood / Contact Us</h1>
+  <p style="text-align: center; color: var(--text-light); margin-bottom: 2rem;">Our 24x7 operated system handles emergency blood stock requests.</p>
+  <hr class="my-4">
+  <form method="post">
+    <div class="form-group" style="margin-bottom: 1.25rem;">
+      <label>Required Blood Group</label>
+      <input type="text" name="bgroup" class="form-control" placeholder="e.g. O+, A-, AB+" value="{{request.form.bgroup or ''}}" required>
+    </div>
+    <div class="form-group" style="margin-bottom: 1.25rem;">
+      <label>Number of Packets (units)</label>
+      <input type="number" name="bpackets" class="form-control" placeholder="Quantity required" value="{{request.form.bpackets or ''}}" required>
+    </div>
+    <div class="form-group" style="margin-bottom: 1.25rem;">
+      <label>Full Name</label>
+      <input type="text" name="fname" class="form-control" placeholder="Your Full Name" value="{{request.form.fname or ''}}" required>
+    </div>
+    <div class="form-group" style="margin-bottom: 2rem;">
+      <label>Delivery / Hospital Address</label>
+      <input type="text" name="adress" class="form-control" placeholder="Hospital/Delivery destination address" value="{{request.form.adress or ''}}" required>
+    </div>
+    <button type="submit" class="btn btn-primary btn-block" style="padding: 12px; font-size: 1.05rem;">Submit Request</button>
+  </form>
+</div>
+{% endblock %}

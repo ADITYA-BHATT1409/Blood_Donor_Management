@@ -1,0 +1,253 @@
+/* Custom Style System for Blood Bank Monitoring System */
+/* Theme: Beige & Crimson Michelangelo Hand Aesthetic */
+
+:root {
+  --bg-primary: #e6dfd3;
+  --bg-card: #faf6ee;
+  --primary-red: #9c1c1c;
+  --primary-red-hover: #7e1414;
+  --text-dark: #2c2720;
+  --text-light: #70675c;
+  --border-color: #d8cfc0;
+  --radius-lg: 16px;
+  --radius-md: 10px;
+  --radius-sm: 6px;
+  --shadow-sm: 0 2px 4px rgba(44, 39, 32, 0.05);
+  --shadow-md: 0 10px 20px rgba(44, 39, 32, 0.08);
+  --shadow-lg: 0 20px 40px rgba(44, 39, 32, 0.12);
+  --font-family: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-dark);
+  font-family: var(--font-family);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar overrides */
+.navbar {
+  background-color: var(--primary-red) !important;
+  box-shadow: var(--shadow-sm);
+  border-bottom: 2px solid var(--primary-red-hover);
+  padding: 1rem 2rem;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  font-size: 1.4rem;
+  color: #ffffff !important;
+}
+
+.nav-link {
+  color: rgba(255, 255, 255, 0.9) !important;
+  font-weight: 500;
+  margin-right: 15px;
+  transition: all 0.2s ease;
+  border-radius: var(--radius-sm);
+}
+
+.nav-link:hover {
+  color: #ffffff !important;
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: translateY(-1px);
+}
+
+/* Container spacing */
+.container {
+  margin-top: 40px;
+  margin-bottom: 60px;
+  flex: 1 0 auto;
+}
+
+/* Jumbotron (Cards) */
+.jumbotron {
+  background-color: var(--bg-card) !important;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg) !important;
+  box-shadow: var(--shadow-md);
+  padding: 3rem !important;
+  margin-bottom: 30px;
+  transition: all 0.3s ease;
+}
+
+.jumbotron:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+.jumbotron h1 {
+  font-weight: 700;
+  color: var(--primary-red);
+  letter-spacing: -1px;
+  margin-bottom: 1.5rem;
+}
+
+.jumbotron hr {
+  border-top: 1px solid var(--border-color);
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--primary-red) !important;
+  border-color: var(--primary-red) !important;
+  border-radius: var(--radius-md) !important;
+  font-weight: 600;
+  padding: 10px 24px;
+  letter-spacing: 0.2px;
+  transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-red-hover) !important;
+  border-color: var(--primary-red-hover) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(156, 28, 28, 0.25);
+}
+
+/* Form inputs */
+.form-control {
+  border-radius: var(--radius-md) !important;
+  border: 1.5px solid var(--border-color) !important;
+  background-color: #ffffff !important;
+  color: var(--text-dark) !important;
+  padding: 12px 16px !important;
+  font-size: 1rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.form-control:focus {
+  border-color: var(--primary-red) !important;
+  box-shadow: 0 0 0 3px rgba(156, 28, 28, 0.15) !important;
+  outline: none;
+}
+
+label {
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 6px;
+}
+
+/* Custom cards for inventory */
+.inventory-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 2rem;
+}
+
+.inventory-card {
+  background: var(--bg-card);
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.2s ease;
+}
+
+.inventory-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary-red);
+}
+
+.inventory-card .blood-type {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--primary-red);
+  margin-bottom: 8px;
+}
+
+.inventory-card .blood-volume {
+  font-size: 1.1rem;
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+/* Tables styling */
+.table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+}
+
+.table thead th {
+  background-color: var(--primary-red);
+  color: #ffffff;
+  font-weight: 600;
+  border: none;
+  padding: 16px;
+  font-size: 0.95rem;
+}
+
+.table tbody td {
+  padding: 16px;
+  vertical-align: middle;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-dark);
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table-hover tbody tr:hover {
+  background-color: rgba(156, 28, 28, 0.03);
+}
+
+/* Footer overrides */
+footer {
+  background-color: #201a14 !important;
+  color: #a49a8d !important;
+  margin-top: auto;
+  border-top: 3px solid var(--primary-red);
+}
+
+footer a {
+  color: #cbbcb0 !important;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+footer a:hover {
+  color: var(--primary-red) !important;
+}
+
+footer h5 {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Hero elements */
+.hero-container {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero-img-container {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  border: 4px solid #ffffff;
+}
+
+.hero-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Responsive tweaks */
+@media (max-width: 992px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+  }
+}
